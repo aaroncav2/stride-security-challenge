@@ -14,7 +14,7 @@ fi
 # version (Play requires versionCode to increase each upload)
 VC=${VERSION_CODE:-1}
 sed -i "s/versionCode [0-9]*/versionCode $VC/" android/app/build.gradle
-sed -i "s/versionName \"[^\"]*\"/versionName \"1.0.$VC\"/" android/app/build.gradle
+sed -i "s/versionName \"[^\"]*\"/versionName \"2.0.$VC\"/" android/app/build.gradle
 # release signing from env (only if keystore provided)
 if [ -n "${KEYSTORE_PATH:-}" ]; then
 cat >> android/app/build.gradle <<GRADLE
